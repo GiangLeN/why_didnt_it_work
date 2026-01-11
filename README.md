@@ -13,3 +13,9 @@ What are the tested settings?
 
 
 
+Testing sample HG02080, HG01109 and HG02723.
+Download samples
+
+Running down a list of settings
+Testing HG02080
+
